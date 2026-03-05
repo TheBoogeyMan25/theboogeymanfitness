@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TheBoogeyMan Fitness</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<div class="logo">TheBoogeyMan Fitness</div>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#story">My Story</a></li>
+<li><a href="#transformation">Transformation</a></li>
+<li><a href="#workouts">Free Workouts</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+<li class="lang">
+<button onclick="setLang('pl')">PL</button>
+<button onclick="setLang('en')">EN</button>
+<button onclick="setLang('de')">DE</button>
+</li>
+</ul>
+</nav>
+
+<header id="home">
+<h1 data-pl="Twoja przemiana zaczyna się dziś" data-en="Your transformation starts today" data-de="Deine Transformation beginnt heute">Twoja przemiana zaczyna się dziś</h1>
+<p data-pl="Darmowe plany treningowe i moja historia transformacji" data-en="Free workout plans and my transformation story" data-de="Kostenlose Trainingspläne und meine Transformation">Darmowe plany treningowe i moja historia transformacji</p>
+<a class="btn" href="#workouts" data-pl="Zobacz plany treningowe" data-en="See Workout Plans" data-de="Trainingspläne ansehen">Zobacz plany treningowe</a>
+</header>
+
+<section id="story">
+<h2 data-pl="Moja historia" data-en="My Story" data-de="Meine Geschichte">Moja historia</h2>
+<p data-pl="Kilka lat temu zaczynałem od zera. Brak motywacji i wiedzy. Dzięki ciężkiej pracy udało mi się całkowicie odmienić sylwetkę i mentalność." data-en="A few years ago I started from scratch. No motivation, no knowledge. Through hard work, I completely transformed my body and mindset." data-de="Vor ein paar Jahren begann ich von null. Keine Motivation, kein Wissen. Durch harte Arbeit habe ich meinen Körper und meine Denkweise komplett verändert.">Kilka lat temu zaczynałem od zera. Brak motywacji i wiedzy. Dzięki ciężkiej pracy udało mi się całkowicie odmienić sylwetkę i mentalność.</p>
+</section>
+
+<section id="transformation">
+<h2 data-pl="Przemiana" data-en="Transformation" data-de="Transformation">Przemiana</h2>
+<div class="slider">
+<img src="images/przed.jpg" alt="PRZED" class="slide active">
+<img src="images/po.jpg" alt="PO" class="slide">
+<button class="prev">&#10094;</button>
+<button class="next">&#10095;</button>
+</div>
+<p data-pl="To nie była szybka droga. To były lata pracy, potu i dyscypliny. Jeśli ja mogłem – Ty też możesz." 
+data-en="It wasn't a fast journey. It took years of work, sweat, and discipline. If I could do it, you can too." 
+data-de="Es war kein schneller Weg. Es dauerte Jahre harter Arbeit, Schweiß und Disziplin. Wenn ich es geschafft habe, kannst du es auch.">To nie była szybka droga. To były lata pracy, potu i dyscypliny. Jeśli ja mogłem – Ty też możesz.</p>
+</section>
+
+<section id="workouts">
+<h2 data-pl="Darmowe plany treningowe" data-en="Free Workouts" data-de="Kostenlose Trainingspläne">Darmowe plany treningowe</h2>
+<div class="plans">
+<div class="plan">
+<h3 data-pl="Plan dla początkujących" data-en="Beginner Plan" data-de="Anfängerplan">Plan dla początkujących</h3>
+<p data-pl="3 treningi w tygodniu. Nauka podstaw i budowanie siły." data-en="3 workouts per week. Learn basics and build strength." data-de="3 Trainingseinheiten pro Woche. Grundlagen lernen und Kraft aufbauen.">3 treningi w tygodniu. Nauka podstaw i budowanie siły.</p>
+<a href="pdfs/beginner.pdf" target="_blank" data-pl="Pobierz plan" data-en="Download Plan" data-de="Plan herunterladen">Pobierz plan</a>
+</div>
+<div class="plan">
+<h3 data-pl="Plan budowy masy" data-en="Muscle Plan" data-de="Muskelaufbauplan">Plan budowy masy</h3>
+<p data-pl="4-5 treningów tygodniowo. Skupienie na rozwoju mięśni." data-en="4-5 workouts per week. Focus on muscle growth." data-de="4-5 Trainingseinheiten pro Woche. Fokus auf Muskelaufbau.">4-5 treningów tygodniowo. Skupienie na rozwoju mięśni.</p>
+<a href="pdfs/muscle.pdf" target="_blank" data-pl="Pobierz plan" data-en="Download Plan" data-de="Plan herunterladen">Pobierz plan</a>
+</div>
+<div class="plan">
+<h3 data-pl="Plan redukcji" data-en="Fat Loss Plan" data-de="Fettabbauplan">Plan redukcji</h3>
+<p data-pl="Trening + spalanie tkanki tłuszczowej." data-en="Workout + fat burning." data-de="Training + Fettverbrennung.">Trening + spalanie tkanki tłuszczowej.</p>
+<a href="pdfs/fatloss.pdf" target="_blank" data-pl="Pobierz plan" data-en="Download Plan" data-de="Plan herunterladen">Pobierz plan</a>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<h2 data-pl="Galeria przemiany" data-en="Transformation Gallery" data-de="Transformationsgalerie">Galeria przemiany</h2>
+<div class="slider">
+<img src="images/przed.jpg" alt="PRZED" class="slide active">
+<img src="images/po.jpg" alt="PO" class="slide">
+<button class="prev">&#10094;</button>
+<button class="next">&#10095;</button>
+</div>
+</section>
+
+<section id="contact">
+<h2 data-pl="Kontakt" data-en="Contact" data-de="Kontakt">Kontakt</h2>
+<p data-pl="Instagram: @TheBoogeyMan25official" data-en="Instagram: @TheBoogeyMan25official" data-de="Instagram: @TheBoogeyMan25official">Instagram: @TheBoogeyMan25official</p>
+</section>
+
+<footer>
+<p>© TheBoogeyMan Fitness</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
